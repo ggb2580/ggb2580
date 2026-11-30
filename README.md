@@ -1,14 +1,31 @@
 # 🧙 一个在 Java 世界缓慢升级的魔法师
 
-大三学生 · 后端开发（实习寻找中）  
-相信代码能改变世界，更相信能先改变自己的 `bug` 数量。
+
+</div>
+
+
+<div align="center">
+
+✨ **Goal is Self-Consistent AI** ✨
+
+<!--
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=jingyaogong&show_icons=true&theme=merko)
+-->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jingyaogong/jingyaogong/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jingyaogong/jingyaogong/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jingyaogong/jingyaogong/output/github-contribution-grid-snake.svg">
+</picture>
+
 
 ## 🧭 关于我
-
-- 🎓 软件工程 2023级（大三）
-- 🔭 正在从 `Spring Boot 熟练工` 向 `真正懂并发/懂 JVM 的工程师` 过渡
-- 🌱 现阶段沉迷：**Java 并发编程** · **JVM 调优** · **微服务踩坑**
-- 🧠 人生信条：**先跑起来，再优化**（仅限代码，不包括人生）
+大三学生 · 后端开发
+# 相信代码能改变世界，更相信能先改变自己的 `bug` 数量。
+ #🎓 软件工程 2023级（大三）
+ #🔭 正在从 `Spring Boot 熟练工` 向 `真正懂并发/懂 JVM 的工程师` 过渡
+ #🌱 现阶段沉迷：**Java 并发编程** · **JVM 调优** · **微服务踩坑**
+ #🧠 人生信条：**先跑起来，再优化**
 
 ## 🛠 我目前能拿得出手的
 
@@ -22,10 +39,6 @@
 | 中间件 | RabbitMQ / Kafka | ⭐⭐  |
 | 工具 | Git / Docker / Linux | ⭐⭐⭐  熟练掌握常用的指令|
 
-## 📦 最近在做的项目（真实学习项目）
+## 📫 怎么找到我
+ 📧 Email: junkaiw123@outlook.com 
 
-- 📖 **个人博客系统** – 从单体演进到微服务（Spring Cloud + Gateway + Nacos），正在做  
-- 💰 **模拟秒杀系统** – 学习 Redis 预减库存 + Kafka 异步下单，压测中
-
-## 📫 怎么找到我（实习求内推）
-- 📧 Email: junkaiw123@outlook.com 
